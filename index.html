@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maikado1</title>
+    <link rel="icon" href="profile-pic.webp" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap");
+
+      :root {
+        --bg-primary: #0a041a;
+        --bg-secondary: #140a35;
+        --bg-surface: #2f1c66;
+        --bg-surface-hover: #321b7f;
+
+        --text-primary: #fff;
+        --text-secondary: #cfcfcf;
+        --text-muted: #777;
+
+        --color-primary: #3b5bff;
+        --color-secondary: #0742d9;
+        --color-primary-glass: rgba(59, 91, 255, 0.3);
+        --color-secondary-glass: rgba(7, 66, 217, 0.3);
+        --color-warning: #de8807;
+        --color-success: #04b828;
+        --color-danger: #b80416;
+        --color-danger-glass: rgba(184, 4, 22, 0.8);
+
+        --border-color-primary: #bdbdbd;
+        --border-color-secondary: #888;
+
+        --blur-sm: 4px;
+        --blur-md: 8px;
+        --blur-lg: 16px;
+
+        --font-size-sm: 14px;
+        --font-size-md: 18px;
+        --font-size-lg: 24px;
+        --font-size-xl: 32px;
+
+        --radius-sm: 8px;
+        --radius-md: 12px;
+        --radius-lg: 16px;
+
+        --space-xs: 4px;
+        --space-sm: 8px;
+        --space-md: 12px;
+        --space-lg: 16px;
+        --space-xl: 24px;
+
+        --shadow-sm: 0 4px 8px rgba(0, 0, 0, 0.2);
+        --shadow-md: 0 8px 12px rgba(0, 0, 0, 0.3);
+        --shadow-lg: 0 12px 16px rgba(0, 0, 0, 0.4);
+
+        --transition-slow: 0.5s ease-in-out;
+        --transition-normal: 0.3s ease-in-out;
+        --transition-fast: 0.2s ease-in-out;
+
+        --z-popup: 1000;
+        --z-toast-notification: 10000;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Lexend", Arial, Helvetica, sans-serif;
+        border: none;
+        outline: none;
+        text-decoration: none;
+        list-style: none;
+      }
+
+      body {
+        background: var(--bg-primary);
+        color: var(--text-primary);
+        width: 100vw;
+        min-height: 100vh;
+        overflow-x: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .container {
+        max-width: 400px;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        gap: var(--space-lg);
+      }
+
+      a {
+        padding: var(--space-md) var(--space-xl);
+        border-radius: var(--radius-lg);
+        box-shadow: 0 0 8px rgba(59, 91, 255, 0.3);
+        background: linear-gradient(
+          165deg,
+          var(--bg-surface),
+          var(--color-secondary)
+        );
+        color: var(--text-primary);
+        width: 100%;
+        transition:
+          background var(--transition-normal),
+          transform var(--transition-fast);
+        border: 1px solid var(--color-primary);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: var(--space-md);
+      }
+      a:hover {
+        background: var(--color-primary);
+        transform: scaleX(1.05);
+      }
+      img {
+        border-radius: 50%;
+        box-shadow: var(--shadow-md);
+        width: 100px;
+        height: 100px;
+      }
+      .links {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: var(--space-md);
+      }
+      .top {
+        text-align: center;
+      }
+      .bottom {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        padding: var(--space-lg);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .bottom p {
+        color: var(--text-muted);
+        font-size: var(--font-size-sm);
+      }
+      /* .disabled {
+        opacity: 0.5;
+        pointer-events: none;
+      }
+      .disabled:hover {
+        transform: none;
+        background: linear-gradient(
+          165deg,
+          var(--bg-surface),
+          var(--color-secondary)
+        );
+      } */
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <img src="profile-pic.webp" alt="" />
+
+      <div class="top">
+        <h1>Maikado1</h1>
+        <h3>Links zu allen Social Medias</h3>
+      </div>
+
+      <div class="links">
+        <a href="https://www.youtube.com/@maikadoo" target="_blank"
+          ><i class="fab fa-youtube"></i>YouTube</a
+        >
+        <a href="https://www.tiktok.com/@maikado1" target="_blank"
+          ><i class="fab fa-tiktok"></i>TikTok</a
+        >
+        <a href="https://www.twitch.tv/maikado1" target="_blank"
+          ><i class="fab fa-twitch"></i>Twitch</a
+        >
+        <a href="https://discord.gg/ykNtBvA3" target="_blank"
+          ><i class="fab fa-discord"></i>Discord Server</a
+        >
+      </div>
+
+      <div class="bottom">
+        <p>Made by DevPatrick, 2026</p>
+      </div>
+    </div>
+  </body>
+</html>
